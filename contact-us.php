@@ -33,6 +33,7 @@
 <body>
     <?php include 'header.php' ?>
     <section class="contact-slide-section">
+        <div class="slide-overlay"></div>
         <div class="contact-slide-div">
             <div class="contact-slide-content">
                 <span class="contact-slide-tag">
@@ -88,7 +89,6 @@
     </section>
 
     <section class="contact-section">
-
         <section class="body-div"> 
             <div class="body-div-in">
                 <div class="contact">
@@ -224,8 +224,62 @@
             </div>
         </section>
 
-    </section>
+        <section class="body-div">
+            <div class="body-div-in">
+                <div class="contact-location">
+                    <!-- LEFT SIDE: MAP -->
+                    <div class="location-map">
+                        <iframe
+                            src="https://www.google.com/maps?q=AfooTECH+Global,+12+Kotco,+Ode-Remo,+Ogun+State,+Nigeria&output=embed"
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
 
+                    <!-- RIGHT SIDE: OFFICE DETAILS -->
+                    <div class="contact-location-details">
+                        <span class="contact-label">
+                            <span class="label-line"></span>
+                            OUR LOCATION
+                        </span>
+                        <h2>Visit Our Office</h2>
+                        <p>
+                            We'd love to welcome you! Visit our office
+                            and let us discuss how Coopiva can help
+                            your cooperative society grow.
+                        </p>
+
+                        <div class="location-address">
+                            <div class="location-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+
+                            <div>
+                                <h4>Our Office Address</h4>
+                                <span>
+                                    12, Kotco Road, Ode Remo,
+                                    Ogun State, Nigeria.
+                                </span>
+                            </div>
+                        </div>
+
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=place_id:ChIJM_2x6UvXOxARkJcC4c89MCg"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="location-direction-btn">
+                            <i class="bi bi-map"></i>
+                            Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+    <?php include 'footer.php' ?>
 </body>
 
 </html>
