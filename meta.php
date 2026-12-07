@@ -12,7 +12,10 @@
     rel="stylesheet" />
 <link href="<?php echo $websiteUrl ?>/style/main-style.css?v=<?php echo $codeVersion ?>" type="text/css"
     rel="stylesheet" />
-
+<link href="<?php echo $websiteUrl ?>/style/header.css?v=<?php echo $codeVersion ?>" type="text/css"
+    rel="stylesheet" />
+<link href="<?php echo $websiteUrl ?>/style/footer.css?v=<?php echo $codeVersion ?>" type="text/css"
+    rel="stylesheet" />
 <link href="<?php echo $websiteUrl ?>/artisan/style/sign-up.css?v=<?php echo $codeVersion ?>" type="text/css"
     rel="stylesheet" />
 
